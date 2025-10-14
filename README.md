@@ -1,4 +1,5 @@
 # Library Management System (C++)
+<img width="853" height="609" alt="Screenshot 2025-10-14 144345" src="https://github.com/user-attachments/assets/b7f1c36b-253f-44f7-8e99-43470e45827c" />
 
 A console-based Library Management System built in **C++** using **Object-Oriented Programming (OOP)** and **file handling**.
 
